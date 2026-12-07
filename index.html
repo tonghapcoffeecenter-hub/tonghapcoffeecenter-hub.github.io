@@ -1,45 +1,2601 @@
-<!DOCTYPE html>
+ <!DOCTYPE html>
 <html lang="ko">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>통합커피장비센터</title>
 <meta name="description" content="통합커피장비센터는 카페폐업, 중고 커피머신, 제빙기, 그라인더, 냉장쇼케이스 및 카페장비 매입과 일괄정리 상담을 안내하는 전문센터입니다.">
-<meta name="robots" content="index,follow">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#354633">
 <link rel="canonical" href="https://tonghapcoffeecenter-hub.github.io/">
+
 <meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
 <meta property="og:title" content="통합커피장비센터">
 <meta property="og:description" content="카페폐업 중고 커피장비 매입 및 카페장비 일괄정리 전문센터입니다.">
 <meta property="og:url" content="https://tonghapcoffeecenter-hub.github.io/">
 <meta property="og:site_name" content="통합커피장비센터">
-<meta property="og:locale" content="ko_KR">
+<meta property="og:image" content="https://tonghapcoffeecenter-hub.github.io/file_00000000fb4c820b96770f989197f40c.png">
+<meta property="og:image:alt" content="카페 매장 및 업소용 커피장비 참고 이미지">
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "@id":"https://tonghapcoffeecenter-hub.github.io/#organization",
+  "name":"통합커피장비센터",
+  "alternateName":"EVER KOREA",
+  "url":"https://tonghapcoffeecenter-hub.github.io/",
+  "telephone":"+82-10-8877-5951",
+  "email":"kimsuyoung0118@naver.com",
+  "taxID":"403-46-00681",
+  "image":"https://tonghapcoffeecenter-hub.github.io/file_00000000fb4c820b96770f989197f40c.png",
+  "areaServed":[
+    "대구","경산","현풍","구미","김천","안동",
+    "포항","경주","부산","울산","창원","김해",
+    "양산","진주","사천","거제","통영","대전"
+  ],
+  "sameAs":[
+    "https://m.blog.naver.com/kimsuyoung0118",
+    "https://naver.me/GtYTKGOO",
+    "https://www.instagram.com/technician_kim_pro_82/",
+    "https://www.youtube.com/channel/UCo3Bu9YAJvMjAS2i_94Z3fQ"
+  ]
+}
+</script>
+
 <style>
-*{box-sizing:border-box}
-body{margin:0;background:#f5f7f6;color:#20332d;font-family:Arial,'Malgun Gothic',sans-serif;line-height:1.85;word-break:keep-all}
-main{max-width:760px;margin:auto;padding:64px 24px}
-h1{font-size:clamp(30px,7vw,44px);line-height:1.4;margin:0 0 20px}
-h2{font-size:23px;margin:36px 0 12px}
-p{font-size:17px;margin:0 0 20px}
-.button{display:block;width:100%;max-width:360px;margin:28px 0;padding:17px 20px;border-radius:8px;background:#12342f;color:#fff;text-align:center;text-decoration:none;font-size:19px;font-weight:bold}
-footer{margin-top:40px;padding-top:20px;border-top:1px solid #d4ded9;font-size:14px}
+:root{
+  --olive:#354633;
+  --olive-deep:#263725;
+  --olive-light:#65764e;
+  --sage:#e5eadf;
+  --ivory:#f5f1e7;
+  --cream:#fcfaf5;
+  --white:#ffffff;
+  --gold:#b59b68;
+  --line:#cbd2c1;
+  --text:#29362b;
+  --muted:#596456;
+  --yellow:#fee500;
+}
+
+*{
+  box-sizing:border-box;
+}
+
+html{
+  scroll-behavior:smooth;
+  scroll-padding-top:20px;
+  -webkit-text-size-adjust:100%;
+}
+
+body{
+  margin:0;
+  background:#e9ece3;
+  color:var(--text);
+  font-family:"Malgun Gothic","Apple SD Gothic Neo",Arial,sans-serif;
+  font-size:16px;
+  line-height:1.85;
+  word-break:keep-all;
+  overflow-wrap:anywhere;
+}
+
+a{
+  color:inherit;
+  text-decoration:none;
+}
+
+img{
+  display:block;
+  width:100%;
+  height:auto;
+}
+
+svg{
+  display:block;
+  flex-shrink:0;
+}
+
+main{
+  width:100%;
+  max-width:1280px;
+  margin:0 auto;
+  background:var(--cream);
+}
+
+h1,h2,h3,p,figure{
+  margin-top:0;
+}
+
+a:focus-visible,
+summary:focus-visible{
+  outline:3px solid #8a754c;
+  outline-offset:4px;
+}
+
+/* 상단 브랜드 */
+
+.top{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:15px;
+  padding:22px 5%;
+  background:var(--ivory);
+  border-bottom:1px solid var(--line);
+}
+
+.brand{
+  display:flex;
+  align-items:center;
+  gap:13px;
+  min-width:0;
+}
+
+.logo{
+  width:60px;
+  height:60px;
+  display:grid;
+  place-items:center;
+  flex-shrink:0;
+  color:var(--olive);
+  border:2px solid var(--olive-light);
+  border-radius:50%;
+  background:var(--white);
+}
+
+.logo svg{
+  width:35px;
+  height:35px;
+}
+
+.brand strong{
+  display:block;
+  color:var(--olive);
+  font-size:clamp(20px,3vw,29px);
+  font-weight:900;
+  letter-spacing:-1.3px;
+  line-height:1.45;
+}
+
+.brand small{
+  display:block;
+  margin-top:4px;
+  font-size:11px;
+  font-weight:700;
+  letter-spacing:2.8px;
+  color:var(--olive-light);
+}
+
+.top-tel{
+  flex-shrink:0;
+  padding:11px 17px;
+  border:1px solid var(--olive-light);
+  border-radius:8px;
+  color:var(--olive);
+  background:var(--white);
+  font-size:14px;
+  font-weight:800;
+}
+
+/* 상단 메뉴 */
+
+.menu{
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  justify-content:center;
+  gap:10px 30px;
+  padding:15px 12px;
+  background:var(--olive);
+  color:var(--white);
+  border-bottom:3px solid var(--gold);
+  font-size:14px;
+  font-weight:700;
+}
+
+.menu a{
+  padding:3px 0;
+}
+
+/* 메인 사진 및 브랜드 */
+
+.hero{
+  position:relative;
+  min-height:680px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:110px 6% 65px;
+  overflow:hidden;
+  isolation:isolate;
+  background:var(--olive-deep);
+}
+
+.hero-photo{
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  object-position:center 48%;
+  z-index:-2;
+}
+
+.hero::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  z-index:-1;
+  background:linear-gradient(
+    180deg,
+    rgba(20,29,18,.15) 0%,
+    rgba(20,29,18,.52) 38%,
+    rgba(20,29,18,.80) 100%
+  );
+}
+
+.hero-content{
+  position:relative;
+  width:100%;
+  max-width:1000px;
+  text-align:center;
+  color:var(--white);
+  padding:32px 18px;
+}
+
+.eyebrow{
+  display:inline-block;
+  padding:7px 18px;
+  border:1px solid #ffffff80;
+  border-radius:4px;
+  color:#fff8e8;
+  font-size:13px;
+  font-weight:800;
+  letter-spacing:3px;
+  background:#26372580;
+}
+
+h1{
+  font-size:clamp(38px,6.2vw,78px);
+  line-height:1.3;
+  font-weight:900;
+  letter-spacing:-2.5px;
+  margin:24px 0 25px;
+  color:#ffffff;
+  text-shadow:none;
+}
+
+.hero-divider{
+  width:70px;
+  height:3px;
+  margin:0 auto 25px;
+  background:#e4d2a7;
+}
+
+.hero-regions{
+  font-size:clamp(14px,1.7vw,19px);
+  font-weight:700;
+  line-height:1.9;
+  color:#fffdf5;
+  margin:0 auto 20px;
+}
+
+.hero-service{
+  font-size:clamp(16px,2.1vw,23px);
+  line-height:1.8;
+  font-weight:700;
+  color:#ffffff;
+  margin:0;
+}
+
+.hero-note{
+  position:absolute;
+  right:14px;
+  bottom:12px;
+  padding:3px 9px;
+  background:#263725c9;
+  border:1px solid #ffffff40;
+  border-radius:4px;
+  font-size:10px;
+  color:#ffffff;
+}
+
+/* 독립형 무료견적 영역 */
+
+.cta-area{
+  padding:30px 6%;
+  text-align:center;
+  background:var(--ivory);
+  border-top:3px solid var(--gold);
+  border-bottom:1px solid var(--line);
+}
+
+.cta-frame{
+  width:100%;
+  max-width:680px;
+  margin:0 auto;
+  padding:15px;
+  border:1px solid var(--olive-light);
+  border-radius:16px;
+  background:var(--white);
+}
+
+.cta{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:14px;
+  width:100%;
+  min-height:84px;
+  padding:15px 12px;
+  background:var(--yellow);
+  color:#391f1f;
+  border:1px solid #e0c900;
+  border-radius:11px;
+  font-size:clamp(25px,4vw,33px);
+  font-weight:900;
+  letter-spacing:-1px;
+}
+
+.cta svg{
+  width:43px;
+  height:43px;
+}
+
+.cta:hover{
+  background:#f4dc00;
+}
+
+.cta-area p{
+  margin:13px 0 0;
+  color:var(--muted);
+  font-size:13px;
+  line-height:1.7;
+}
+
+/* 공통 콘텐츠 */
+
+.section{
+  padding:65px 6%;
+  border-bottom:1px solid var(--line);
+}
+
+.light{
+  background:var(--cream);
+  color:var(--text);
+}
+
+.soft{
+  background:var(--ivory);
+  color:var(--text);
+}
+
+.dark{
+  background:var(--olive);
+  color:var(--white);
+}
+
+.kicker{
+  display:block;
+  color:var(--olive-light);
+  font-size:12px;
+  font-weight:800;
+  letter-spacing:2.5px;
+  margin-bottom:12px;
+}
+
+.dark .kicker{
+  color:#e4d2a7;
+}
+
+h2{
+  font-size:clamp(27px,4vw,42px);
+  line-height:1.4;
+  font-weight:900;
+  letter-spacing:-1.3px;
+  margin:0 0 22px;
+}
+
+h3{
+  font-size:21px;
+  font-weight:800;
+  line-height:1.5;
+  margin:0 0 12px;
+}
+
+.section p{
+  font-size:16px;
+  line-height:1.9;
+  margin:0 0 19px;
+}
+
+.section-heading{
+  margin-bottom:30px;
+  padding-bottom:20px;
+  border-bottom:1px solid var(--line);
+}
+
+.dark .section-heading{
+  border-color:#ffffff40;
+}
+
+.section-heading p{
+  margin-bottom:0;
+}
+
+/* 회사 소개 */
+
+.about-panel{
+  padding:30px;
+  border:1px solid var(--olive-light);
+  border-radius:16px;
+  background:var(--white);
+}
+
+.about-panel h3{
+  color:var(--olive);
+}
+
+.about-panel p:last-child{
+  margin-bottom:0;
+}
+
+.values{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:14px;
+  margin-top:24px;
+}
+
+.value{
+  padding:24px 12px;
+  background:var(--sage);
+  border:1px solid var(--line);
+  border-radius:12px;
+  text-align:center;
+}
+
+.value b{
+  display:block;
+  color:var(--olive);
+  font-size:21px;
+  font-weight:900;
+  margin-bottom:5px;
+}
+
+.value span{
+  font-size:13px;
+  color:var(--muted);
+}
+
+/* 취급 장비 */
+
+.equipment{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:16px;
+}
+
+.item{
+  position:relative;
+  padding:24px 20px;
+  background:var(--white);
+  border:1px solid var(--line);
+  border-top:4px solid var(--olive-light);
+  border-radius:12px;
+  color:var(--text);
+}
+
+.item .num{
+  display:block;
+  margin-bottom:14px;
+  font-size:11px;
+  letter-spacing:1.5px;
+  font-weight:800;
+  color:var(--olive-light);
+}
+
+.item h3{
+  color:var(--olive);
+  font-size:20px;
+}
+
+.item p{
+  font-size:14px;
+  line-height:1.8;
+  margin:0;
+}
+
+/* 상담 진행 절차 */
+
+.process{
+  display:grid;
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:14px;
+}
+
+.step{
+  padding:24px 18px;
+  border:1px solid var(--line);
+  border-radius:12px;
+  background:var(--white);
+  color:var(--text);
+}
+
+.step b{
+  display:grid;
+  place-items:center;
+  width:44px;
+  height:44px;
+  margin-bottom:17px;
+  border:1px solid var(--olive-light);
+  border-radius:50%;
+  background:var(--sage);
+  color:var(--olive);
+  font-size:19px;
+  font-weight:900;
+}
+
+.step h3{
+  font-size:19px;
+  color:var(--olive);
+}
+
+.step p{
+  font-size:14px;
+  margin:0;
+}
+
+/* 지역별 스토리 콘텐츠 */
+
+.region-group{
+  margin-top:34px;
+}
+
+.region-group-title{
+  display:flex;
+  align-items:center;
+  gap:12px;
+  padding:15px 18px;
+  margin-bottom:16px;
+  border:1px solid var(--olive-light);
+  border-radius:8px;
+  background:var(--olive);
+  color:var(--white);
+  font-size:21px;
+  font-weight:800;
+}
+
+.regions{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:16px;
+}
+
+.region{
+  display:flex;
+  flex-direction:column;
+  align-items:stretch;
+  min-width:0;
+  padding:23px 19px;
+  border:1px solid var(--olive-light);
+  border-radius:13px;
+  background:var(--white);
+  color:var(--text);
+}
+
+.region-label{
+  display:inline-block;
+  align-self:flex-start;
+  margin-bottom:12px;
+  padding:3px 10px;
+  border:1px solid var(--line);
+  border-radius:4px;
+  background:var(--sage);
+  color:var(--olive);
+  font-size:11px;
+  font-weight:800;
+}
+
+.region h3{
+  color:var(--olive);
+  font-size:22px;
+  letter-spacing:-.7px;
+  margin:0 0 12px;
+}
+
+.region p{
+  color:var(--muted);
+  font-size:14px;
+  line-height:1.85;
+  margin:0 0 18px;
+}
+
+.region-link{
+  display:block;
+  margin-top:auto;
+  padding:11px 8px;
+  text-align:center;
+  border:1px solid var(--olive-light);
+  border-radius:7px;
+  background:var(--ivory);
+  color:var(--olive);
+  font-size:13px;
+  font-weight:800;
+}
+
+.region-link:hover{
+  background:var(--olive);
+  color:var(--white);
+}
+
+.all-regions{
+  margin-top:25px;
+  padding:25px 18px;
+  text-align:center;
+  background:var(--sage);
+  border:1px solid var(--olive-light);
+  border-radius:13px;
+}
+
+.all-regions p{
+  font-size:14px;
+}
+
+.primary-link{
+  display:block;
+  width:100%;
+  max-width:520px;
+  margin:0 auto;
+  padding:15px 12px;
+  border:1px solid var(--olive-deep);
+  border-radius:9px;
+  background:var(--olive);
+  color:var(--white);
+  text-align:center;
+  font-size:17px;
+  font-weight:800;
+}
+
+/* 고객 가이드 */
+
+.guide-grid{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:15px;
+}
+
+.guide{
+  padding:23px;
+  background:var(--white);
+  border:1px solid var(--line);
+  border-left:4px solid var(--olive-light);
+  border-radius:9px;
+}
+
+.guide h3{
+  color:var(--olive);
+  font-size:19px;
+}
+
+.guide p{
+  font-size:15px;
+  margin:0;
+}
+
+/* 지원사업 */
+
+.notice{
+  padding:27px;
+  border:1px solid #d8dfce;
+  border-radius:13px;
+  background:var(--cream);
+  color:var(--text);
+}
+
+.notice h3{
+  color:var(--olive);
+}
+
+.support-links{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:12px;
+  margin-top:20px;
+}
+
+.support-links a{
+  display:block;
+  padding:14px 10px;
+  border:1px solid var(--olive-light);
+  border-radius:8px;
+  background:var(--white);
+  color:var(--olive);
+  font-size:14px;
+  font-weight:800;
+  text-align:center;
+}
+
+/* Q&A */
+
+.faq details{
+  padding:19px 21px;
+  margin:12px 0;
+  background:var(--white);
+  border:1px solid var(--line);
+  border-radius:10px;
+}
+
+.faq details[open]{
+  border-color:var(--olive-light);
+}
+
+.faq summary{
+  cursor:pointer;
+  color:var(--olive);
+  font-size:17px;
+  font-weight:800;
+  line-height:1.7;
+}
+
+.faq details p{
+  padding-top:14px;
+  margin:14px 0 0;
+  border-top:1px solid var(--line);
+  font-size:15px;
+  line-height:1.85;
+}
+
+.q-mark{
+  display:inline-block;
+  color:var(--olive-light);
+  font-weight:900;
+  margin-right:7px;
+}
+
+.a-mark{
+  font-weight:900;
+  color:var(--olive);
+  margin-right:7px;
+}
+
+/* 고객 상담 */
+
+.contact{
+  text-align:center;
+}
+
+.contact-panel{
+  max-width:760px;
+  margin:0 auto;
+  padding:35px 20px;
+  border:1px solid var(--olive-light);
+  border-radius:16px;
+  background:var(--white);
+}
+
+.phone{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:10px;
+  padding:14px 23px;
+  border:2px solid var(--olive-light);
+  border-radius:10px;
+  color:var(--olive);
+  font-size:clamp(24px,5vw,35px);
+  font-weight:900;
+}
+
+.contact-info{
+  margin-top:20px;
+  color:var(--muted);
+  font-size:15px;
+  line-height:1.9;
+}
+
+/* 공식 SNS */
+
+footer{
+  padding:45px 6% 35px;
+  background:var(--olive-deep);
+  color:var(--white);
+  border-top:4px solid var(--gold);
+  text-align:center;
+}
+
+footer .kicker{
+  color:#e4d2a7;
+}
+
+footer h3{
+  color:#ffffff;
+  font-size:24px;
+}
+
+.social{
+  display:grid;
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:12px;
+  max-width:850px;
+  margin:24px auto 35px;
+}
+
+.social a{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:9px;
+  padding:14px 8px;
+  min-height:58px;
+  border:1px solid var(--line);
+  border-radius:9px;
+  background:var(--white);
+  color:var(--olive);
+  font-size:13px;
+  font-weight:800;
+}
+
+.social svg{
+  width:29px;
+  height:29px;
+}
+
+.naver{
+  display:grid;
+  place-items:center;
+  flex-shrink:0;
+  width:29px;
+  height:29px;
+  border-radius:6px;
+  background:#03c75a;
+  color:#ffffff;
+  font-size:21px;
+  font-weight:900;
+  line-height:1;
+}
+
+/* 사업자 정보 */
+
+.company{
+  padding:30px 15px 15px;
+  border-top:1px solid #ffffff40;
+}
+
+.company strong{
+  display:block;
+  font-size:27px;
+  font-weight:900;
+  letter-spacing:-1px;
+  color:#ffffff;
+}
+
+.company-en{
+  display:block;
+  margin:6px 0 22px;
+  color:#e4d2a7;
+  font-size:12px;
+  font-weight:700;
+  letter-spacing:3px;
+}
+
+.company p{
+  margin:7px 0;
+  color:#e2e7de;
+  font-size:14px;
+  line-height:1.8;
+}
+
+.company a{
+  color:#ffffff;
+}
+
+.company .copyright{
+  margin-top:26px;
+  font-size:10px;
+  letter-spacing:.4px;
+  color:#c5cfc1;
+}
+
+/* 태블릿 반응형 */
+
+@media(max-width:900px){
+
+  .hero{
+    min-height:610px;
+  }
+
+  .equipment,
+  .regions{
+    grid-template-columns:repeat(2,minmax(0,1fr));
+  }
+
+  .process{
+    grid-template-columns:repeat(2,minmax(0,1fr));
+  }
+
+}
+
+/* 모바일 반응형 */
+
+@media(max-width:650px){
+
+  .top{
+    padding:16px 12px;
+    gap:8px;
+  }
+
+  .brand{
+    gap:8px;
+  }
+
+  .logo{
+    width:43px;
+    height:43px;
+    border-width:1px;
+  }
+
+  .logo svg{
+    width:27px;
+    height:27px;
+  }
+
+  .brand strong{
+    font-size:clamp(16px,4.8vw,23px);
+    letter-spacing:-.8px;
+  }
+
+  .brand small{
+    margin-top:2px;
+    font-size:9px;
+    letter-spacing:1.6px;
+  }
+
+  .top-tel{
+    padding:7px 8px;
+    font-size:11px;
+    border-radius:6px;
+  }
+
+  .menu{
+    gap:7px 17px;
+    padding:12px 8px;
+    font-size:12px;
+  }
+
+  .hero{
+    min-height:560px;
+    padding:105px 10px 40px;
+    align-items:center;
+  }
+
+  .hero-photo{
+    object-position:center center;
+  }
+
+  .hero-content{
+    padding:22px 3px;
+  }
+
+  .eyebrow{
+    font-size:10px;
+    letter-spacing:2px;
+    padding:6px 13px;
+  }
+
+  h1{
+    font-size:clamp(29px,9.4vw,58px);
+    line-height:1.35;
+    letter-spacing:-1.7px;
+    margin:22px 0 20px;
+  }
+
+  .hero-divider{
+    width:48px;
+    height:2px;
+    margin-bottom:21px;
+  }
+
+  .hero-regions{
+    font-size:12px;
+    line-height:2;
+    margin-bottom:18px;
+    letter-spacing:-.15px;
+  }
+
+  .hero-service{
+    font-size:15px;
+    line-height:1.85;
+    letter-spacing:-.4px;
+  }
+
+  .hero-note{
+    right:9px;
+    bottom:9px;
+    font-size:9px;
+  }
+
+  .cta-area{
+    padding:22px 15px;
+  }
+
+  .cta-frame{
+    padding:10px;
+    border-radius:13px;
+  }
+
+  .cta{
+    min-height:78px;
+    font-size:28px;
+    gap:11px;
+  }
+
+  .cta svg{
+    width:37px;
+    height:37px;
+  }
+
+  .cta-area p{
+    font-size:12px;
+  }
+
+  .section{
+    padding:43px 17px;
+  }
+
+  .kicker{
+    font-size:10px;
+    letter-spacing:2px;
+  }
+
+  h2{
+    font-size:29px;
+    line-height:1.45;
+    letter-spacing:-1.2px;
+  }
+
+  h3{
+    font-size:19px;
+  }
+
+  .section p{
+    font-size:15px;
+    line-height:1.9;
+  }
+
+  .section-heading{
+    margin-bottom:23px;
+    padding-bottom:17px;
+  }
+
+  .about-panel{
+    padding:22px 17px;
+  }
+
+  .values{
+    gap:7px;
+    margin-top:17px;
+  }
+
+  .value{
+    padding:17px 4px;
+    border-radius:8px;
+  }
+
+  .value b{
+    font-size:16px;
+  }
+
+  .value span{
+    font-size:10px;
+  }
+
+  .equipment{
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:10px;
+  }
+
+  .item{
+    padding:18px 12px;
+    border-top-width:3px;
+    border-radius:9px;
+  }
+
+  .item .num{
+    font-size:9px;
+    letter-spacing:.6px;
+    margin-bottom:10px;
+  }
+
+  .item h3{
+    font-size:17px;
+  }
+
+  .item p{
+    font-size:13px;
+    line-height:1.8;
+  }
+
+  .process{
+    gap:10px;
+  }
+
+  .step{
+    padding:18px 12px;
+    border-radius:9px;
+  }
+
+  .step b{
+    width:38px;
+    height:38px;
+    font-size:17px;
+    margin-bottom:13px;
+  }
+
+  .step h3{
+    font-size:17px;
+  }
+
+  .step p{
+    font-size:13px;
+  }
+
+  .region-group{
+    margin-top:27px;
+  }
+
+  .region-group-title{
+    padding:12px 14px;
+    font-size:18px;
+  }
+
+  .regions{
+    grid-template-columns:1fr;
+    gap:12px;
+  }
+
+  .region{
+    padding:21px 18px;
+    border-radius:11px;
+  }
+
+  .region h3{
+    font-size:22px;
+  }
+
+  .region p{
+    font-size:14px;
+    line-height:1.85;
+  }
+
+  .region-link{
+    padding:12px 8px;
+    font-size:14px;
+  }
+
+  .all-regions{
+    padding:22px 13px;
+  }
+
+  .primary-link{
+    font-size:16px;
+  }
+
+  .guide-grid{
+    grid-template-columns:1fr;
+    gap:12px;
+  }
+
+  .guide{
+    padding:20px 16px;
+  }
+
+  .guide h3{
+    font-size:18px;
+  }
+
+  .guide p{
+    font-size:14px;
+  }
+
+  .notice{
+    padding:22px 16px;
+  }
+
+  .support-links{
+    grid-template-columns:1fr;
+    gap:10px;
+  }
+
+  .faq details{
+    padding:16px 15px;
+  }
+
+  .faq summary{
+    font-size:16px;
+  }
+
+  .faq details p{
+    font-size:14px;
+  }
+
+  .contact-panel{
+    padding:27px 15px;
+  }
+
+  .phone{
+    padding:13px 16px;
+    font-size:26px;
+  }
+
+  footer{
+    padding:35px 17px 25px;
+  }
+
+  .social{
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:10px;
+    margin:20px auto 28px;
+  }
+
+  .social a{
+    font-size:12px;
+    min-height:56px;
+  }
+
+  .company{
+    padding:25px 4px 10px;
+  }
+
+  .company strong{
+    font-size:25px;
+  }
+
+  .company p{
+    font-size:13px;
+  }
+
+}
+
+@media(max-width:360px){
+
+  .hero{
+    min-height:530px;
+  }
+
+  h1{
+    font-size:30px;
+  }
+
+  .hero-regions{
+    font-size:11px;
+  }
+
+  .hero-service{
+    font-size:14px;
+  }
+
+  .brand strong{
+    font-size:16px;
+  }
+
+  .top-tel{
+    font-size:10px;
+  }
+
+}
+
+@media(prefers-reduced-motion:reduce){
+
+  html{
+    scroll-behavior:auto;
+  }
+
+}
+
 </style>
 </head>
 <body>
 <main>
-<header>
-<h1>통합커피장비센터</h1>
-<p>카페폐업 및 중고 커피장비 매입 전문센터</p>
-<a class="button" href="https://tonghapcoffeecenter-hub.github.io/tonghap-coffee-center.github.io/">홈페이지 바로가기</a>
+
+<header class="top">
+
+<a class="brand" href="https://tonghapcoffeecenter-hub.github.io/" aria-label="통합커피장비센터 메인 홈페이지">
+
+<span class="logo">
+<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="M9 18h26v10c0 8-5 12-13 12S9 36 9 28Z"/>
+<path d="M35 20h4a5 5 0 0 1 0 10h-5"/>
+<path d="M6 44h34"/>
+<path d="M17 4c-6 5 5 7 0 11"/>
+<path d="M27 4c-6 5 5 7 0 11"/>
+</svg>
+</span>
+
+<span>
+<strong>통합커피장비센터</strong>
+<small>EVER KOREA</small>
+</span>
+
+</a>
+
+<a class="top-tel" href="tel:01088775951">
+전화상담
+</a>
+
 </header>
-<section>
-<h2>카페폐업과 중고 커피장비 정리</h2>
-<p>카페 운영을 마무리할 때는 매장에 남아 있는 장비의 매입 가능 여부와 반출 일정을 함께 확인하는 것이 중요합니다.</p>
-<p>통합커피장비센터에서는 커피머신, 그라인더, 제빙기, 냉장쇼케이스, 테이블냉장고 및 베이커리 장비의 중고매입과 일괄정리 상담을 안내합니다.</p>
-<h2>카페장비 매입 상담 안내</h2>
-<p>장비의 제조사와 모델명, 사용 상태, 설치 환경을 확인하면 보다 구체적인 상담이 가능합니다. 매장 철거 일정이 정해져 있다면 장비 반출 일정도 미리 확인해 보시기 바랍니다.</p>
-<p>지역별 카페폐업 안내와 자세한 장비 정리 상담은 공식 홈페이지에서 확인하실 수 있습니다.</p>
+
+<nav class="menu" aria-label="공식 홈페이지 주요 메뉴">
+
+<a href="#about">회사소개</a>
+<a href="#equipment">취급장비</a>
+<a href="#process">매입절차</a>
+<a href="#regions">지역별안내</a>
+<a href="#faq">고객 Q&amp;A</a>
+<a href="#contact">고객센터</a>
+
+</nav>
+
+<!-- 메인 브랜드 이미지 -->
+
+<section class="hero" aria-labelledby="main-title">
+
+<img
+class="hero-photo"
+src="https://tonghapcoffeecenter-hub.github.io/file_00000000fb4c820b96770f989197f40c.png"
+alt="업소용 커피머신과 그라인더 냉장쇼케이스가 설치된 카페 매장 참고 이미지"
+fetchpriority="high"
+decoding="async">
+
+<div class="hero-content">
+
+<span class="eyebrow">
+EVER KOREA
+</span>
+
+<h1 id="main-title">통합커피장비센터</h1>
+
+<div class="hero-divider" aria-hidden="true"></div>
+
+<p class="hero-regions">
+대구 · 경산 · 현풍 · 구미 · 김천 · 안동<br>
+포항 · 경주 · 부산 · 울산 · 창원 · 김해<br>
+양산 · 진주 · 사천 · 거제 · 통영 · 대전
+</p>
+
+<p class="hero-service">
+중고 커피머신 · 제빙기 · 그라인더<br>
+냉장쇼케이스 · 베이커리 장비<br>
+카페폐업 및 중고커피장비 매입 전문센터
+</p>
+
+</div>
+
+<span class="hero-note">
+카페 매장 참고 이미지
+</span>
+
 </section>
-<footer>통합커피장비센터</footer>
+
+<!-- 메인 사진 아래 독립형 무료견적 -->
+
+<div class="cta-area">
+
+<div class="cta-frame">
+
+<a
+class="cta"
+href="https://tonghap-used-center.github.io/tonghap-center/"
+aria-label="통합센터 메인 홈페이지 무료견적 보기">
+
+<svg viewBox="0 0 48 48" aria-hidden="true">
+
+<path
+fill="#391f1f"
+d="M24 5C12.4 5 3 12.5 3 21.7c0 6.1 4.1 11.4 10.3 14.4l-2 7.1c-.2.8.6 1.3 1.3.9l8.5-5.8c.9.1 1.9.2 2.9.2 11.6 0 21-7.5 21-16.8S35.6 5 24 5Z"/>
+
+<text
+x="24"
+y="26"
+fill="#fee500"
+font-family="Arial,sans-serif"
+font-size="11"
+font-weight="900"
+text-anchor="middle">TALK</text>
+
+</svg>
+
+<span>무료견적보기</span>
+
+</a>
+
+<p>
+카페장비 사진과 매장 위치로 간편하게 견적 상담
+</p>
+
+</div>
+
+</div>
+
+<!-- 회사 소개 -->
+
+<section class="section light" id="about">
+
+<div class="section-heading">
+
+<span class="kicker">
+ABOUT EVER KOREA
+</span>
+
+<h2>
+통합커피장비센터<br>
+회사소개
+</h2>
+
+<p>
+카페 운영의 마지막 순간까지,<br>
+사용하셨던 장비의 가치를 함께 생각합니다.
+</p>
+
+</div>
+
+<div class="about-panel">
+
+<h3>
+중고커피장비의 가치를 알아보는 전문센터
+</h3>
+
+<p>
+카페를 정리할 때 가장 먼저 고민하게 되는 것은 오랫동안 사용했던 커피머신과 주변기기를 어떻게 정리해야 하는가입니다. 아직 사용할 수 있는 장비라면 폐기하기 전에 중고매입 가능 여부부터 확인하는 것이 좋습니다.
+</p>
+
+<p>
+통합커피장비센터는 카페폐업, 중고 커피머신, 제빙기, 그라인더, 냉장쇼케이스 및 카페장비 매입과 일괄정리 상담을 안내하는 전문센터입니다.
+</p>
+
+<p>
+개인 카페부터 프랜차이즈 커피숍, 디저트 카페, 베이커리 매장까지 장비의 모델과 사용 상태, 매장 환경을 확인하여 매입 가능 품목과 정리 일정을 상담해 드립니다.
+</p>
+
+<p>
+카페 전체를 정리하는 경우뿐만 아니라 커피머신 교체나 개별 장비 판매를 준비하시는 고객도 상담하실 수 있습니다.
+</p>
+
+</div>
+
+<div class="values">
+
+<div class="value">
+<b>전문상담</b>
+<span>장비별 가치 확인</span>
+</div>
+
+<div class="value">
+<b>무료견적</b>
+<span>간편한 사진 상담</span>
+</div>
+
+<div class="value">
+<b>일괄정리</b>
+<span>매장 일정 협의</span>
+</div>
+
+</div>
+
+</section>
+
+<!-- 주요 취급 장비 -->
+
+<section class="section soft" id="equipment">
+
+<div class="section-heading">
+
+<span class="kicker">
+COFFEE EQUIPMENT
+</span>
+
+<h2>
+중고커피장비<br>
+주요 매입 상담 품목
+</h2>
+
+<p>
+커피머신 한 대부터 베이커리 장비와 카페 주변기기까지 제조사, 모델명, 연식 및 사용 상태에 따라 매입 가능 여부를 확인합니다.
+</p>
+
+</div>
+
+<div class="equipment">
+
+<article class="item">
+
+<span class="num">
+01 / ESPRESSO MACHINE
+</span>
+
+<h3>업소용 커피머신</h3>
+
+<p>
+라마르조코, 라심발리, 훼마, 산레모, 누오바 시모넬리 등 업소용 에스프레소 머신.
+</p>
+
+</article>
+
+<article class="item">
+
+<span class="num">
+02 / COFFEE GRINDER
+</span>
+
+<h3>원두 그라인더</h3>
+
+<p>
+말코닉, 메저, 안핌 등 자동 그라인더 및 원두 분쇄 장비.
+</p>
+
+</article>
+
+<article class="item">
+
+<span class="num">
+03 / ICE MAKER
+</span>
+
+<h3>업소용 제빙기</h3>
+
+<p>
+카페용 공랭식·수랭식 제빙기 및 대용량 얼음 생산 장비.
+</p>
+
+</article>
+
+<article class="item">
+
+<span class="num">
+04 / SHOWCASE
+</span>
+
+<h3>냉장 쇼케이스</h3>
+
+<p>
+케이크 쇼케이스, 디저트 진열장, 음료 냉장 쇼케이스.
+</p>
+
+</article>
+
+<article class="item">
+
+<span class="num">
+05 / BAKERY OVEN
+</span>
+
+<h3>베이커리 오븐</h3>
+
+<p>
+데크오븐, 컨벡션오븐 및 베이커리 카페용 제과·제빵 오븐.
+</p>
+
+</article>
+
+<article class="item">
+
+<span class="num">
+06 / BAKERY EQUIPMENT
+</span>
+
+<h3>제과·제빵 장비</h3>
+
+<p>
+반죽기, 도우컨디셔너, 발효기 및 베이커리 주변 설비.
+</p>
+
+</article>
+
+<article class="item">
+
+<span class="num">
+07 / REFRIGERATION
+</span>
+
+<h3>냉장·냉동 장비</h3>
+
+<p>
+테이블냉장고, 업소용 냉장고, 냉동고 및 식재료 보관 장비.
+</p>
+
+</article>
+
+<article class="item">
+
+<span class="num">
+08 / ACCESSORIES
+</span>
+
+<h3>카페 주변기기</h3>
+
+<p>
+바이타믹스 블렌더, 온수기, 컵실링기, 세척기 등 카페 운영 장비.
+</p>
+
+</article>
+
+<article class="item">
+
+<span class="num">
+09 / TOTAL SERVICE
+</span>
+
+<h3>카페장비 일괄정리</h3>
+
+<p>
+매장 전체 장비와 집기의 매입 가능 품목 확인 및 반출 일정 상담.
+</p>
+
+</article>
+
+</div>
+
+</section>
+
+<!-- 매입 진행 절차 -->
+
+<section class="section light" id="process">
+
+<div class="section-heading">
+
+<span class="kicker">
+SERVICE PROCESS
+</span>
+
+<h2>
+무료견적부터<br>
+카페장비 일괄정리까지
+</h2>
+
+<p>
+복잡하게 생각하지 않으셔도 됩니다. 매장에 설치된 장비 사진과 정리 희망 날짜를 준비하시면 상담을 시작하실 수 있습니다.
+</p>
+
+</div>
+
+<div class="process">
+
+<article class="step">
+
+<b>01</b>
+
+<h3>사진견적 신청</h3>
+
+<p>
+매장 위치와 장비 전체 사진, 모델명 및 정리 희망 날짜를 전달해 주세요.
+</p>
+
+</article>
+
+<article class="step">
+
+<b>02</b>
+
+<h3>매입견적 확인</h3>
+
+<p>
+제품의 연식과 작동 상태, 설치 환경을 확인하고 매입 가능 품목을 상담합니다.
+</p>
+
+</article>
+
+<article class="step">
+
+<b>03</b>
+
+<h3>방문일정 협의</h3>
+
+<p>
+영업 종료일과 매장 인도 날짜를 고려하여 방문 및 장비 반출 일정을 협의합니다.
+</p>
+
+</article>
+
+<article class="step">
+
+<b>04</b>
+
+<h3>장비 일괄정리</h3>
+
+<p>
+사전에 협의한 매입 품목과 정산 조건에 따라 장비 정리를 진행합니다.
+</p>
+
+</article>
+
+</div>
+
+<div class="all-regions">
+
+<h3>
+장비를 분리하기 전에 견적부터 확인하세요.
+</h3>
+
+<p>
+커피머신과 제빙기는 정상적으로 설치되어 있는 상태에서 사진을 촬영하면 장비 상태와 반출 조건을 확인하는 데 도움이 됩니다.
+</p>
+
+<a
+class="primary-link"
+href="https://tonghapcoffeecenter-hub.github.io/tonghap-coffee-center.github.io/">
+
+기존 전문 홈페이지 바로가기 →
+
+</a>
+
+</div>
+
+</section>
+
+
+<!-- 지역별 카페폐업 전문 안내 -->
+
+<section class="section soft" id="regions">
+
+<div class="section-heading">
+
+<span class="kicker">
+REGIONAL COFFEE EQUIPMENT SERVICE
+</span>
+
+<h2>
+지역별 카페폐업<br>
+중고커피장비 매입 안내
+</h2>
+
+<p>
+대구부터 부산, 울산, 경북, 경남, 대전까지. 지역별 카페 운영 환경과 장비 정리 상황에 맞추어 전문 상담을 안내합니다.
+</p>
+
+<p>
+아래 내용은 카페를 정리할 때 참고할 수 있는 상황별 상담 사례 예시입니다.
+</p>
+
+</div>
+
+<!-- 대구 경북 -->
+
+<div class="region-group">
+
+<h3 class="region-group-title">
+대구 · 경북 지역
+</h3>
+
+<div class="regions">
+
+<article class="region">
+
+<span class="region-label">
+DAEGU
+</span>
+
+<h3>대구 카페폐업</h3>
+
+<p>
+수성구에서 오랫동안 운영하던 개인 카페를 정리하는 상황이라면 커피머신과 제빙기를 각각 판매하기보다 전문센터의 일괄견적을 비교해 보세요. 매장 인도 날짜에 맞춘 장비 정리에도 도움이 됩니다.
+</p>
+
+<a class="region-link" href="https://tonghapcoffeecenter-hub.github.io/tonghap-coffee-center.github.io/daegu1.html">
+대구 지역 상세 안내 →
+</a>
+
+</article>
+
+<article class="region">
+
+<span class="region-label">
+GYEONGSAN
+</span>
+
+<h3>경산 카페폐업</h3>
+
+<p>
+베이커리 카페를 정리할 때는 데크오븐과 반죽기, 도우컨디셔너처럼 부피가 큰 장비가 고민입니다. 전문센터를 통해 커피장비와 제빵 설비를 함께 상담하면 반출 계획을 세우기 편리합니다.
+</p>
+
+<a class="region-link" href="https://tonghapcoffeecenter-hub.github.io/tonghap-coffee-center.github.io/gyeongsan1.html">
+경산 지역 상세 안내 →
+</a>
+
+</article>
+
+<article class="region">
+
+<span class="region-label">
+HYEONPUNG
+</span>
+
+<h3>현풍 카페폐업</h3>
+
+<p>
+테크노폴리스에서 소규모 디저트 카페를 운영하다 새로운 일을 준비하는 경우, 냉장쇼케이스와 커피머신의 중고 가치부터 확인해 보세요. 사용 기간이 짧은 장비라면 모델명도 함께 준비하는 것이 좋습니다.
+</p>
+
+<a class="region-link" href="https://tonghapcoffeecenter-hub.github.io/tonghap-coffee-center.github.io/hyeonpung1.html">
+현풍 지역 상세 안내 →
+</a>
+
+</article>
+
+<article class="region">
+
+<span class="region-label">
+GUMI
+</span>
+
+<h3>구미 카페폐업</h3>
+
+<p>
+인동에서 운영하던 커피숍의 계약 종료일이 가까워졌다면 커피머신과 그라인더, 온수기의 매입 여부를 먼저 알아보세요. 전문센터와 반출 일정을 협의하면 매장 인도 준비가 한결 수월해집니다.
+</p>
+
+<a class="region-link" href="https://tonghapcoffeecenter-hub.github.io/tonghap-coffee-center.github.io/gumi1.html">
+구미 지역 상세 안내 →
+</a>
+
+</article>
+
+<article class="region">
+
+<span class="region-label">
+GIMCHEON
+</span>
+
+<h3>김천 카페폐업</h3>
+
+<p>
+혁신도시에서 운영하던 테이크아웃 커피숍을 정리할 때는 제빙기와 테이블냉장고까지 빠짐없이 확인해야 합니다. 작은 주변기기도 사진견적을 통해 함께 정리할 수 있는지 알아보세요.
+</p>
+
+<a class="region-link" href="https://tonghapcoffeecenter-hub.github.io/tonghap-coffee-center.github.io/gimcheon1.html">
+김천 지역 상세 안내 →
+</a>
+
+</article>
+
+<article class="region">
+
+<span class="region-label">
+ANDONG
+</span>
+
+<h3>안동 카페폐업</h3>
+
+<p>
+옥동에서 운영하던 브런치 카페라면 커피장비 외에도 냉장고와 블렌더, 조리용 주변기기가 남을 수 있습니다. 장비별 매입 가능 여부를 구분하면 불필요한 폐기 비용을 줄이는 데 도움이 됩니다.
+</p>
+
+<a class="region-link" href="https://tonghapcoffeecenter-hub.github.io/tonghap-coffee-center.github.io/andong1.html">
+안동 지역 상세 안내 →
+</a>
+
+</article>
+
+<article class="region">
+
+<span class="region-label">
+POHANG
+</span>
+
+<h3>포항 카페폐업</h3>
+
+<p>
+영일대 인근 카페처럼 제빙기와 냉장설비 사용량이 많았던 매장은 장비 관리 상태가 중요합니다. 정상 작동 여부와 설치 환경을 확인한 뒤 전문센터의 매입 상담을 받아보세요.
+</p>
+
+<a class="region-link" href="https://tonghapcoffeecenter-hub.github.io/tonghap-coffee-center.github.io/pohang1.html">
+포항 지역 상세 안내 →
+</a>
+
+</article>
+
+<article class="region">
+
+<span class="region-label">
+GYEONGJU
+</span>
+
+<h3>경주 카페폐업</h3>
+
+<p>
+황리단길에서 운영하던 디저트 카페를 정리하는 상황이라면 오븐과 케이크쇼케이스, 커피머신의 반출 동선을 미리 확인하는 것이 좋습니다. 매장 출입구와 운반 조건도 함께 상담해 보세요.
+</p>
+
+<a class="region-link" href="https://tonghapcoffeecenter-hub.github.io/tonghap-coffee-center.github.io/gyeongju1.html">
+경주 지역 상세 안내 →
+</a>
+
+</article>
+
+</div>
+
+</div>
+
+<!-- 부산 울산 경남 -->
+
+<div class="region-group">
+
+<h3 class="region-group-title">
+부산 · 울산 · 경남 지역
+</h3>
+
+<div class="regions">
+
+<article class="region">
+
+<span class="region-label">
+BUSAN
+</span>
+
+<h3>부산 카페폐업</h3>
+
+<p>
+해운대에서 디저트 카페를 운영하다 매장을 정리할 때 커피머신과 데크오븐, 반죽기를 따로 판매하기는 쉽지 않습니다. 전문센터의 일괄매입 상담을 통해 장비별 가치와 반출 일정을 비교해 보세요.
+</p>
+
+<a class="region-link" href="https://tonghapcoffeecenter-hub.github.io/tonghap-coffee-center.github.io/busan1.html">
+부산 지역 상세 안내 →
+</a>
+
+</article>
+
+<article class="region">
+
+<span class="region-label">
+ULSAN
+</span>
+
+<h3>울산 카페폐업</h3>
+
+<p>
+삼산동에서 운영하던 프랜차이즈 커피숍을 정리할 경우 본사 소유 장비와 직접 구매한 장비를 구분해야 합니다. 소유권을 확인한 뒤 전문센터에 상담하면 매입 대상을 정하기 편리합니다.
+</p>
+
+<a class="region-link" href="https://tonghapcoffeecenter-hub.github.io/tonghap-coffee-center.github.io/ulsan1.html">
+울산 지역 상세 안내 →
+</a>
+
+</article>
+
+<article class="region">
+
+<span class="region-label">
+CHANGWON
+</span>
+
+<h3>창원 카페폐업</h3>
+
+<p>
+의창구 중동에서 운영하던 개인 디저트 카페처럼 장비와 집기가 함께 남아 있는 매장은 개별 판매와 일괄매입을 비교하는 것이 좋습니다. 창원·마산·진해 지역의 정리 일정을 상담해 보세요.
+</p>
+
+<a class="region-link" href="https://tonghapcoffeecenter-hub.github.io/tonghap-coffee-center.github.io/changwon1.html">
+창원 지역 상세 안내 →
+</a>
+
+</article>
+
+<article class="region">
+
+<span class="region-label">
+GIMHAE
+</span>
+
+<h3>김해 카페폐업</h3>
+
+<p>
+장유에서 운영하던 커피숍의 임대차 계약이 끝나간다면 커피머신과 원두그라인더, 제빙기를 분리하기 전에 사진을 남겨두세요. 전문센터에서 장비 상태와 매입 가능 여부를 확인하는 데 도움이 됩니다.
+</p>
+
+<a class="region-link" href="https://tonghapcoffeecenter-hub.github.io/tonghap-coffee-center.github.io/gimhae1.html">
+김해 지역 상세 안내 →
+</a>
+
+</article>
+
+<article class="region">
+
+<span class="region-label">
+YANGSAN
+</span>
+
+<h3>양산 카페폐업</h3>
+
+<p>
+물금에서 카페 영업을 마무리할 때는 장비 매입과 매장 원상복구를 별도로 구분하는 것이 중요합니다. 냉장쇼케이스와 커피장비의 견적을 먼저 확인한 후 철거 일정을 준비해 보세요.
+</p>
+
+<a class="region-link" href="https://tonghapcoffeecenter-hub.github.io/tonghap-coffee-center.github.io/yangsan1.html">
+양산 지역 상세 안내 →
+</a>
+
+</article>
+
+<article class="region">
+
+<span class="region-label">
+JINJU
+</span>
+
+<h3>진주 카페폐업</h3>
+
+<p>
+충무공동에서 운영하던 베이커리 카페라면 반죽기와 컨벡션오븐, 냉동고까지 정리해야 할 수 있습니다. 무거운 장비의 운반 조건을 전문센터와 미리 협의하는 것이 좋습니다.
+</p>
+
+<a class="region-link" href="https://tonghapcoffeecenter-hub.github.io/tonghap-coffee-center.github.io/jinju1.html">
+진주 지역 상세 안내 →
+</a>
+
+</article>
+
+<article class="region">
+
+<span class="region-label">
+SACHEON
+</span>
+
+<h3>사천 카페폐업</h3>
+
+<p>
+삼천포에서 운영하던 소규모 커피숍을 정리한다면 커피머신뿐 아니라 온수기와 블렌더 같은 주변기기도 확인해 보세요. 한 번의 상담으로 매입 가능한 장비를 구분할 수 있습니다.
+</p>
+
+<a class="region-link" href="https://tonghapcoffeecenter-hub.github.io/tonghap-coffee-center.github.io/sacheon1.html">
+사천 지역 상세 안내 →
+</a>
+
+</article>
+
+<article class="region">
+
+<span class="region-label">
+GEOJE
+</span>
+
+<h3>거제 카페폐업</h3>
+
+<p>
+고현동에서 운영하던 카페의 이전이나 폐업을 준비할 때는 대형 커피머신과 냉장설비의 운반 일정이 중요합니다. 매장 위치와 출입구 조건을 알려주시면 반출 상담에 도움이 됩니다.
+</p>
+
+<a class="region-link" href="https://tonghapcoffeecenter-hub.github.io/tonghap-coffee-center.github.io/geoje1.html">
+거제 지역 상세 안내 →
+</a>
+
+</article>
+
+<article class="region">
+
+<span class="region-label">
+TONGYEONG
+</span>
+
+<h3>통영 카페폐업</h3>
+
+<p>
+항남동에서 운영하던 관광지 카페처럼 계절별 이용량 차이가 있는 매장은 장비별 사용 상태를 확인하는 것이 좋습니다. 제빙기와 냉장쇼케이스까지 전문센터의 매입 상담을 받아보세요.
+</p>
+
+<a class="region-link" href="https://tonghapcoffeecenter-hub.github.io/tonghap-coffee-center.github.io/tongyeong1.html">
+통영 지역 상세 안내 →
+</a>
+
+</article>
+
+</div>
+
+</div>
+
+<!-- 대전 -->
+
+<div class="region-group">
+
+<h3 class="region-group-title">
+대전 지역
+</h3>
+
+<div class="regions">
+
+<article class="region">
+
+<span class="region-label">
+DAEJEON
+</span>
+
+<h3>대전 카페폐업</h3>
+
+<p>
+둔산동에서 운영하던 커피 전문점의 장비를 정리할 때는 커피머신의 제조사와 모델, 구입 시기, 관리 상태를 확인해 보세요. 전문센터와 상담하여 개별 매입과 일괄정리 방법을 비교할 수 있습니다.
+</p>
+
+<a class="region-link" href="https://tonghapcoffeecenter-hub.github.io/tonghap-coffee-center.github.io/daejeon1.html">
+대전 지역 상세 안내 →
+</a>
+
+</article>
+
+</div>
+
+</div>
+
+<div class="all-regions">
+
+<h3>
+지역별 전체 홈페이지
+</h3>
+
+<p>
+카페폐업 및 중고커피장비 매입에 관한 지역별 상세 안내를 확인하실 수 있습니다.
+</p>
+
+<a class="primary-link" href="https://tonghapcoffeecenter-hub.github.io/tonghap-coffee-center.github.io/region-links.html">
+지역별 전체 홈페이지 보기 →
+</a>
+
+</div>
+
+</section>
+
+<!-- 고객 전문 가이드 -->
+
+<section class="section light">
+
+<div class="section-heading">
+
+<span class="kicker">
+PROFESSIONAL CUSTOMER GUIDE
+</span>
+
+<h2>
+카페 정리 전<br>
+알아두면 좋은 정보
+</h2>
+
+<p>
+매장 정리를 준비하는 과정에서 놓치기 쉬운 네 가지 사항을 안내합니다.
+</p>
+
+</div>
+
+<div class="guide-grid">
+
+<article class="guide">
+
+<h3>01. 장비의 중고 가치</h3>
+
+<p>
+같은 커피머신이라도 모델과 제조연도, 관리 상태에 따라 매입견적이 달라질 수 있습니다. 정상적으로 작동할 때 장비 사진을 준비해 주세요.
+</p>
+
+</article>
+
+<article class="guide">
+
+<h3>02. 매입과 철거의 구분</h3>
+
+<p>
+이동 가능한 커피장비와 매장에 고정된 카운터, 벽체, 배관 등은 정리 방법이 다릅니다. 장비 매입과 원상복구 비용을 구분하여 확인하세요.
+</p>
+
+</article>
+
+<article class="guide">
+
+<h3>03. 장비 소유권 확인</h3>
+
+<p>
+렌털이나 리스 계약이 남은 장비, 프랜차이즈 본사 소유의 설비는 임의로 판매할 수 없습니다. 계약 내용을 먼저 확인하시기 바랍니다.
+</p>
+
+</article>
+
+<article class="guide">
+
+<h3>04. 매장 인도 일정</h3>
+
+<p>
+임대차 종료일과 영업 종료일을 확인하고 장비 반출 및 철거 일정을 조율하면 매장 정리 과정에서 발생하는 혼선을 줄일 수 있습니다.
+</p>
+
+</article>
+
+</div>
+
+</section>
+
+<!-- 소상공인 지원사업 -->
+
+<section class="section dark">
+
+<span class="kicker">
+SMALL BUSINESS SUPPORT
+</span>
+
+<h2>
+소상공인 폐업지원<br>
+희망리턴패키지
+</h2>
+
+<div class="notice">
+
+<h3>
+점포철거비 지원사업 안내
+</h3>
+
+<p>
+카페폐업을 준비하는 소상공인이라면 희망리턴패키지의 원스톱폐업지원과 점포철거비 지원사업을 확인해 보시기 바랍니다.
+</p>
+
+<p>
+지원 대상과 신청 조건, 지원 한도 및 제출서류는 해당 연도의 공식 공고에 따라 달라집니다. 철거 공사에 앞서 신청 자격과 진행절차를 확인하시기 바랍니다.
+</p>
+
+<div class="support-links">
+
+<a href="https://www.sbiz.or.kr/nhrp/main.do" target="_blank" rel="noopener noreferrer">
+희망리턴패키지 →
+</a>
+
+<a href="https://www.sbiz24.kr/" target="_blank" rel="noopener noreferrer">
+소상공인24 →
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- 고객 질문과 답변 -->
+
+<section class="section light faq" id="faq">
+
+<div class="section-heading">
+
+<span class="kicker">
+CUSTOMER QUESTIONS &amp; ANSWERS
+</span>
+
+<h2>
+고객 Q&amp;A
+</h2>
+
+<p>
+카페폐업과 중고커피장비 매입 상담에서 궁금해하시는 내용을 안내합니다.
+</p>
+
+</div>
+
+<details>
+
+<summary>
+<span class="q-mark">Q.</span>
+커피머신 한 대만 판매할 수 있나요?
+</summary>
+
+<p>
+<span class="a-mark">A.</span>
+가능합니다. 커피머신이나 그라인더 등 개별 장비의 사진과 모델명을 보내주시면 매입 가능 여부를 상담해 드립니다.
+</p>
+
+</details>
+
+<details>
+
+<summary>
+<span class="q-mark">Q.</span>
+카페 전체 장비를 한 번에 정리할 수 있나요?
+</summary>
+
+<p>
+<span class="a-mark">A.</span>
+커피머신, 제빙기, 그라인더, 쇼케이스, 베이커리 장비와 주변기기를 함께 상담할 수 있습니다. 실제 매입 대상은 견적 과정에서 확인합니다.
+</p>
+
+</details>
+
+<details>
+
+<summary>
+<span class="q-mark">Q.</span>
+무료견적은 어떻게 신청하나요?
+</summary>
+
+<p>
+<span class="a-mark">A.</span>
+매장 위치와 장비 전체 사진, 모델명, 사용 기간 및 정리 희망 날짜를 준비하신 후 무료견적보기를 이용하시면 됩니다.
+</p>
+
+</details>
+
+<details>
+
+<summary>
+<span class="q-mark">Q.</span>
+고장 난 커피장비도 상담할 수 있나요?
+</summary>
+
+<p>
+<span class="a-mark">A.</span>
+제품의 모델과 고장 상태, 부품 수급 가능성에 따라 매입 여부가 달라집니다. 작동하지 않는 부분을 미리 알려주세요.
+</p>
+
+</details>
+
+<details>
+
+<summary>
+<span class="q-mark">Q.</span>
+베이커리 장비도 매입하나요?
+</summary>
+
+<p>
+<span class="a-mark">A.</span>
+데크오븐, 컨벡션오븐, 반죽기, 도우컨디셔너 등 제과·제빵 장비도 상태와 모델에 따라 매입 상담이 가능합니다.
+</p>
+
+</details>
+
+<details>
+
+<summary>
+<span class="q-mark">Q.</span>
+영업 종료 날짜에 맞춰 정리할 수 있나요?
+</summary>
+
+<p>
+<span class="a-mark">A.</span>
+매장 인도 날짜와 장비 반출 조건을 확인하여 방문 일정을 협의합니다. 일정이 정해졌다면 미리 상담하시는 것이 좋습니다.
+</p>
+
+</details>
+
+<details>
+
+<summary>
+<span class="q-mark">Q.</span>
+장비 매입과 점포철거비 지원은 같은 절차인가요?
+</summary>
+
+<p>
+<span class="a-mark">A.</span>
+별개의 절차입니다. 중고커피장비 매입은 장비 정리에 관한 상담이며, 점포철거비 지원은 관련 기관의 공식 신청 조건을 확인해야 합니다.
+</p>
+
+</details>
+
+</section>
+
+<!-- 고객센터 -->
+
+<section class="section soft contact" id="contact">
+
+<span class="kicker">
+CONTACT EVER KOREA
+</span>
+
+<h2>
+통합커피장비센터<br>
+고객상담 안내
+</h2>
+
+<div class="contact-panel">
+
+<h3>
+카페장비 정리,<br>
+전문센터와 상담해 보세요.
+</h3>
+
+<p>
+오랫동안 소중하게 사용하셨던 커피장비.<br>
+장비의 가치를 확인하는 것부터<br>
+매장 정리 일정까지 함께 상담합니다.
+</p>
+
+<a class="phone" href="tel:01088775951">
+
+<svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+
+<path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.1-8.7A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7l.5 3.2a2 2 0 0 1-.6 2.1l-1.3 1.3a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.6l3.2.5a2 2 0 0 1 1.7 2Z"/>
+
+</svg>
+
+010-8877-5951
+
+</a>
+
+<div class="contact-info">
+
+카카오톡 ID : pg3040<br>
+
+이메일 :
+<a href="mailto:kimsuyoung0118@naver.com">
+kimsuyoung0118@naver.com
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- 공식 SNS 및 사업자 정보 -->
+
+<footer>
+
+<span class="kicker">
+OFFICIAL SOCIAL CHANNELS
+</span>
+
+<h3>
+통합커피장비센터 공식 SNS
+</h3>
+
+<nav class="social" aria-label="공식 SNS 채널">
+
+<!-- 네이버 블로그 -->
+
+<a href="https://m.blog.naver.com/kimsuyoung0118" target="_blank" rel="noopener noreferrer">
+
+<svg viewBox="0 0 32 32" aria-hidden="true">
+
+<rect width="32" height="32" rx="7" fill="#03c75a"/>
+
+<path d="M8 7h6l5 9V7h5v18h-6l-5-9v9H8Z" fill="#fff"/>
+
+</svg>
+
+<span>네이버 블로그</span>
+
+</a>
+
+<!-- 네이버 클립 -->
+
+<a href="https://naver.me/GtYTKGOO" target="_blank" rel="noopener noreferrer">
+
+<svg viewBox="0 0 32 32" aria-hidden="true">
+
+<rect width="32" height="32" rx="7" fill="#03c75a"/>
+
+<path d="M12 7h7l-4 9h7L11 26l3-10H7Z" fill="#fff"/>
+
+</svg>
+
+<span>네이버 클립</span>
+
+</a>
+
+<!-- 인스타그램 -->
+
+<a href="https://www.instagram.com/technician_kim_pro_82/" target="_blank" rel="noopener noreferrer">
+
+<svg viewBox="0 0 32 32" aria-hidden="true">
+
+<defs>
+
+<linearGradient id="instagram-gradient" x1="0" y1="1" x2="1" y2="0">
+
+<stop offset="0%" stop-color="#feda75"/>
+
+<stop offset="35%" stop-color="#fa7e1e"/>
+
+<stop offset="70%" stop-color="#d62976"/>
+
+<stop offset="100%" stop-color="#4f5bd5"/>
+
+</linearGradient>
+
+</defs>
+
+<rect width="32" height="32" rx="8" fill="url(#instagram-gradient)"/>
+
+<rect x="7" y="7" width="18" height="18" rx="5" fill="none" stroke="#fff" stroke-width="2"/>
+
+<circle cx="16" cy="16" r="4.5" fill="none" stroke="#fff" stroke-width="2"/>
+
+<circle cx="22" cy="10.5" r="1.5" fill="#fff"/>
+
+</svg>
+
+<span>인스타그램</span>
+
+</a>
+
+<!-- 유튜브 -->
+
+<a href="https://www.youtube.com/channel/UCo3Bu9YAJvMjAS2i_94Z3fQ" target="_blank" rel="noopener noreferrer">
+
+<svg viewBox="0 0 32 32" aria-hidden="true">
+
+<rect x="1" y="5" width="30" height="22" rx="7" fill="#ff0033"/>
+
+<path d="M13 10l10 6-10 6Z" fill="#fff"/>
+
+</svg>
+
+<span>유튜브</span>
+
+</a>
+
+</nav>
+
+<!-- 회사 및 사업자 정보 -->
+
+<div class="company">
+
+<strong>
+통합커피장비센터
+</strong>
+
+<span class="company-en">
+EVER KOREA
+</span>
+
+<p>
+상호 : 통합커피장비센터
+</p>
+
+<p>
+사업자등록번호 : 403-46-00681
+</p>
+
+<p>
+대표전화 :
+<a href="tel:01088775951">
+010-8877-5951
+</a>
+</p>
+
+<p>
+카카오톡 ID : pg3040
+</p>
+
+<p>
+이메일 :
+<a href="mailto:kimsuyoung0118@naver.com">
+kimsuyoung0118@naver.com
+</a>
+</p>
+
+<p>
+카페폐업 · 중고커피머신 · 중고커피장비 매입
+</p>
+
+<p>
+대구 · 경북 · 부산 · 울산 · 경남 · 대전
+</p>
+
+<p style="margin-top:20px;">
+
+<a href="https://tonghapcoffeecenter-hub.github.io/">
+공식 홈페이지
+</a>
+
+&nbsp; | &nbsp;
+
+<a href="https://tonghapcoffeecenter-hub.github.io/tonghap-coffee-center.github.io/">
+전문 서비스 홈페이지
+</a>
+
+</p>
+
+<p class="copyright">
+COPYRIGHT &copy; EVER KOREA.<br>
+ALL RIGHTS RESERVED.
+</p>
+
+</div>
+
+</footer>
+
 </main>
 </body>
 </html>
