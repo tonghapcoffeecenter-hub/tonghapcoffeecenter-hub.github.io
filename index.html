@@ -1,4 +1,4 @@
- <!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="ko">
 <head>
 <meta charset="UTF-8">
@@ -776,17 +776,43 @@ h3{
   background:var(--white);
 }
 
+/* 전화번호 한 줄 고정 */
+
 .phone{
-  display:inline-flex;
+  display:flex;
   align-items:center;
   justify-content:center;
-  gap:10px;
-  padding:14px 23px;
-  border:2px solid var(--olive-light);
-  border-radius:10px;
+  flex-wrap:nowrap;
+  width:fit-content;
+  max-width:100%;
+  min-height:44px;
+  margin:0 auto;
+  padding:10px 14px;
+  gap:8px;
+  border:1px solid var(--olive-light);
+  border-radius:8px;
   color:var(--olive);
-  font-size:clamp(24px,5vw,35px);
-  font-weight:900;
+  background:var(--white);
+  font-size:22px;
+  font-weight:800;
+  font-variant-numeric:tabular-nums;
+  letter-spacing:-.5px;
+  white-space:nowrap;
+  word-break:normal;
+  overflow-wrap:normal;
+  line-height:1.4;
+}
+
+.phone svg{
+  width:20px;
+  height:20px;
+  flex-shrink:0;
+}
+
+.phone span{
+  white-space:nowrap;
+  word-break:normal;
+  overflow-wrap:normal;
 }
 
 .contact-info{
@@ -1225,9 +1251,26 @@ footer h3{
     padding:27px 15px;
   }
 
+  /* 모바일 전화번호 최종 수정 */
+
   .phone{
-    padding:13px 16px;
-    font-size:26px;
+    width:fit-content;
+    max-width:100%;
+    min-height:44px;
+    padding:10px 12px;
+    gap:6px;
+    font-size:clamp(14px,4.5vw,22px);
+    font-weight:800;
+    letter-spacing:-.5px;
+    white-space:nowrap;
+    line-height:1.4;
+    border-width:1px;
+    border-radius:8px;
+  }
+
+  .phone svg{
+    width:18px;
+    height:18px;
   }
 
   footer{
@@ -1283,6 +1326,17 @@ footer h3{
 
   .top-tel{
     font-size:10px;
+  }
+
+  .phone{
+    font-size:15px;
+    padding:9px 8px;
+    gap:5px;
+  }
+
+  .phone svg{
+    width:16px;
+    height:16px;
   }
 
 }
@@ -1733,7 +1787,6 @@ href="https://tonghapcoffeecenter-hub.github.io/tonghap-coffee-center.github.io/
 </div>
 
 </section>
-
 
 <!-- 지역별 카페폐업 전문 안내 -->
 
@@ -2400,15 +2453,29 @@ CONTACT EVER KOREA
 매장 정리 일정까지 함께 상담합니다.
 </p>
 
-<a class="phone" href="tel:01088775951">
+<!-- 전화번호 한 줄 고정 최종 수정 -->
 
-<svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<a
+class="phone"
+href="tel:01088775951"
+aria-label="통합커피장비센터 전화상담 010-8877-5951">
+
+<svg
+viewBox="0 0 24 24"
+width="18"
+height="18"
+fill="none"
+stroke="currentColor"
+stroke-width="1.8"
+stroke-linecap="round"
+stroke-linejoin="round"
+aria-hidden="true">
 
 <path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.1-8.7A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7l.5 3.2a2 2 0 0 1-.6 2.1l-1.3 1.3a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.6l3.2.5a2 2 0 0 1 1.7 2Z"/>
 
 </svg>
 
-010-8877-5951
+<span style="display:inline-block;white-space:nowrap;word-break:normal;overflow-wrap:normal;flex-shrink:0;">010-8877-5951</span>
 
 </a>
 
