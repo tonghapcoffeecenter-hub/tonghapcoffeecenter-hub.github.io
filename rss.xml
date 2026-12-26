@@ -1,80 +1,231 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>통합커피장비센터</title>
-    <link>https://tonghapcoffeecenter-hub.github.io/</link>
-    <description>카페폐업 중고커피머신 제빙기 그라인더 베이커리 장비 매입 및 카페장비 일괄정리 전문센터 공식 안내</description>
-    <language>ko-KR</language>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/">
 
-    <atom:link href="https://tonghapcoffeecenter-hub.github.io/rss.xml" rel="self" type="application/rss+xml"/>
+<channel>
 
-    <image>
-      <url>https://tonghapcoffeecenter-hub.github.io/file_00000000fb4c820b96770f989197f40c.png</url>
-      <title>통합커피장비센터</title>
-      <link>https://tonghapcoffeecenter-hub.github.io/</link>
-    </image>
+<title>통합커피장비센터</title>
 
-    <item>
-      <title>통합커피장비센터</title>
-      <link>https://tonghapcoffeecenter-hub.github.io/</link>
-      <guid isPermaLink="true">https://tonghapcoffeecenter-hub.github.io/</guid>
-      <description><![CDATA[
+<link>https://tonghapcoffeecenter-hub.github.io/</link>
 
-        <p>안녕하세요. 통합커피장비센터입니다.</p>
+<description>통합커피장비센터 EVER KOREA 공식 RSS. 카페폐업 중고커피머신 제빙기 그라인더 베이커리 장비 매입 및 카페장비 일괄정리 전문 상담 안내.</description>
 
-        <img src="https://tonghapcoffeecenter-hub.github.io/file_00000000fb4c820b96770f989197f40c.png" alt="업소용 커피머신과 카페장비 매장 참고 이미지">
+<language>ko-KR</language>
 
-        <p>통합커피장비센터는 개인 카페, 프랜차이즈 커피숍, 디저트 카페, 베이커리 카페 및 브런치 카페의 중고커피장비 매입과 일괄정리 상담을 안내하는 전문센터입니다.</p>
+<copyright>EVER KOREA</copyright>
 
-        <h2>업소용 중고커피머신 매입</h2>
+<atom:link
+href="https://tonghapcoffeecenter-hub.github.io/rss.xml"
+rel="self"
+type="application/rss+xml"/>
 
-        <p>라마르조코, 라심발리, 훼마, 산레모, 누오바 시모넬리 등 업소용 커피머신의 제조사와 모델명, 연식 및 작동 상태를 확인하여 매입 상담을 진행합니다.</p>
+<image>
+<url>https://tonghapcoffeecenter-hub.github.io/file_00000000fb4c820b96770f989197f40c.png</url>
+<title>통합커피장비센터</title>
+<link>https://tonghapcoffeecenter-hub.github.io/</link>
+</image>
 
-        <h2>카페 주변기기 매입</h2>
+<item>
 
-        <p>원두그라인더, 업소용 제빙기, 바이타믹스 블렌더, 핫워터디스펜서, 온수기, 컵실링기, 세척기 및 카페 운영에 필요한 주변기기를 상담합니다.</p>
+<title>통합커피장비센터</title>
 
-        <h2>냉장 및 냉동장비 매입</h2>
+<link>https://tonghapcoffeecenter-hub.github.io/</link>
 
-        <p>케이크쇼케이스, 디저트 냉장쇼케이스, 테이블냉장고, 업소용 냉장고 및 냉동고의 매입 가능 여부를 안내합니다.</p>
+<guid isPermaLink="true">https://tonghapcoffeecenter-hub.github.io/</guid>
 
-        <h2>베이커리 카페 제과 제빵장비</h2>
+<category>기업소개</category>
+<category>중고커피장비 매입</category>
+<category>카페폐업</category>
 
-        <p>데크오븐, 컨벡션오븐, 반죽기, 도우컨디셔너, 발효기 등 베이커리 카페에서 사용하던 제과 제빵장비를 상담합니다.</p>
+<description>통합커피장비센터 EVER KOREA 공식 홈페이지. 기업소개와 운영 철학, 중고커피머신 및 베이커리 장비 전문 매입, 지역별 상담과 무료 사진견적 안내.</description>
 
-        <h2>카페폐업 및 장비 일괄정리</h2>
+<content:encoded><![CDATA[
 
-        <p>커피머신 한 대의 개별 판매부터 카페 전체 장비의 일괄정리까지 제품의 구입 시기와 관리 상태, 매장 환경을 확인하여 매입 가능 품목을 안내합니다.</p>
+<h1>통합커피장비센터</h1>
 
-        <h2>무료견적 및 매입 진행절차</h2>
+<img src="https://tonghapcoffeecenter-hub.github.io/file_00000000fb4c820b96770f989197f40c.png" alt="통합커피장비센터 업소용 커피머신 및 카페장비 참고 이미지">
 
-        <p>1. 매장 위치와 장비 사진 준비</p>
-        <p>2. 제조사와 모델명 및 작동 상태 확인</p>
-        <p>3. 매입 가능 품목과 견적 상담</p>
-        <p>4. 방문 및 장비 반출 일정 협의</p>
-        <p>5. 협의된 조건에 따른 장비 정리</p>
+<h2>통합커피장비센터</h2>
 
-        <h2>지역별 전문 상담 안내</h2>
+<p>안녕하세요. 통합커피장비센터 EVER KOREA입니다.</p>
 
-        <p>대구 경산 현풍 구미 김천 안동 포항 경주 부산 울산 창원 김해 양산 진주 사천 거제 통영 대전 지역의 카페폐업 및 중고커피장비 매입 상담을 안내합니다.</p>
+<p>통합커피장비센터는 개인 커피전문점부터 디저트 카페, 프랜차이즈 커피숍, 대형 베이커리 카페까지 다양한 매장에서 사용하셨던 중고커피장비의 매입과 정리 상담을 안내하는 전문센터입니다.</p>
 
-        <h2>카페폐업 준비 및 철거지원 안내</h2>
+<p>매장 이전이나 장비 교체, 임대차 계약 종료 또는 여러 가지 현실적인 사정으로 카페 정리를 준비하시는 고객님께서는 장비의 처분 방법과 남아 있는 가치를 함께 고민하시게 됩니다.</p>
 
-        <p>카페장비 매입과 점포 원상복구는 별개의 절차입니다. 소상공인 점포철거비 지원사업은 해당 연도의 공식 공고와 신청 자격을 확인하시기 바랍니다.</p>
+<h2>통합커피장비센터의 운영 철학</h2>
 
-        <h2>통합커피장비센터 고객상담</h2>
+<p>고객님께서 소중하게 사용하셨던 커피머신과 베이커리 장비의 가치를 존중하며 제조사와 모델명, 정상 작동 여부 및 관리 상태를 확인하여 매입 가능 여부를 상담합니다.</p>
 
-        <p>제품의 제조연도, 모델명, 작동 상태, 관리 상태 및 현장 조건에 따라 매입 가능 여부와 견적이 달라질 수 있습니다.</p>
+<p>마지막 영업일과 매장 인도 날짜, 장비 설치 환경 및 반출 조건을 고려하여 고객님의 상황에 맞는 정리 일정을 협의합니다.</p>
 
-        <p>대표전화 : 010-8877-5951</p>
-        <p>카카오톡 ID : pg3040</p>
+<h2>통합커피장비센터 전문 사업분야</h2>
 
-        <p><a href="https://tonghapcoffeecenter-hub.github.io/">통합커피장비센터 공식 홈페이지</a></p>
+<ul>
+<li>업소용 중고커피머신 전문 매입</li>
+<li>카페폐업 장비 일괄정리 상담</li>
+<li>베이커리 제과 제빵장비 매입</li>
+<li>매장 이전 및 장비 교체 상담</li>
+<li>무료 사진견적 상담</li>
+<li>지역별 방문견적 상담</li>
+</ul>
 
-        <p>통합커피장비센터 EVER KOREA</p>
+<h2>주요 중고커피장비 매입 품목</h2>
 
-      ]]></description>
-    </item>
+<p>라마르조코, 라심발리, 훼마, 산레모, 누오바 시모넬리 등 업소용 에스프레소 머신과 말코닉, 메저, 안핌 등 원두그라인더의 매입 가능 여부를 상담합니다.</p>
 
-  </channel>
+<p>업소용 제빙기, 바이타믹스 블렌더, 핫워터디스펜서, 컵실링기, 컵세척기 및 카페 주변기기를 상담합니다.</p>
+
+<p>케이크쇼케이스, 디저트 냉장쇼케이스, 테이블냉장고, 업소용 냉장고 및 냉동고의 매입 가능 여부를 안내합니다.</p>
+
+<p>데크오븐, 컨벡션오븐, 스파이럴 믹서, 반죽기, 도우컨디셔너 및 베이커리 장비의 상태와 운반 환경을 확인합니다.</p>
+
+<h2>중고커피장비와 자원순환</h2>
+
+<p>재사용 가능한 커피장비와 베이커리 설비의 가치를 확인하여 불필요한 폐기를 줄이는 방향을 지향합니다.</p>
+
+<h2>무료 사진견적 상담</h2>
+
+<p>매장 위치와 장비 전체 사진, 제조사와 모델명, 제조연도, 작동 상태 및 희망 정리 날짜를 알려주시면 매입 가능 품목과 추가 확인 사항을 안내합니다.</p>
+
+<p><a href="https://tonghap-used-center.github.io/tonghap-center/">통합센터 무료견적 보기</a></p>
+
+<h2>지역별 전문 상담 안내</h2>
+
+<p>대구, 경산, 현풍, 구미, 김천, 안동, 포항, 경주, 부산, 울산, 창원, 김해, 양산, 진주, 사천, 거제, 통영, 대전 지역의 카페폐업 및 중고커피장비 매입 상담을 안내합니다.</p>
+
+<h2>소상공인 폐업지원 안내</h2>
+
+<p>중고커피장비 매입과 점포 철거 및 원상복구는 별개의 절차입니다. 소상공인 점포철거비 지원사업은 해당 연도의 공식 공고와 신청 조건을 확인하시기 바랍니다.</p>
+
+<p><a href="https://www.sbiz.or.kr/nhrp/main.do">희망리턴패키지 공식 홈페이지</a></p>
+
+<p><a href="https://www.sbiz24.kr/">소상공인24 공식 홈페이지</a></p>
+
+<h2>통합커피장비센터 공식 안내</h2>
+
+<p>통합커피장비센터 EVER KOREA</p>
+<p>사업자등록번호 : 403-46-00681</p>
+<p>대표전화 : 010-8877-5951</p>
+<p>카카오톡 ID : pg3040</p>
+<p>이메일 : kimsuyoung0118@naver.com</p>
+
+<p><a href="https://tonghapcoffeecenter-hub.github.io/">통합커피장비센터 공식 홈페이지</a></p>
+
+<p><a href="https://tonghapcoffeecenter-hub.github.io/tonghap-coffee-center.github.io/">통합커피장비센터 전문 서비스 홈페이지</a></p>
+
+]]></content:encoded>
+
+</item>
+
+<item>
+
+<title>통합커피장비센터 전문 서비스 홈페이지</title>
+
+<link>https://tonghapcoffeecenter-hub.github.io/tonghap-coffee-center.github.io/</link>
+
+<guid isPermaLink="true">https://tonghapcoffeecenter-hub.github.io/tonghap-coffee-center.github.io/</guid>
+
+<category>카페폐업 장비정리</category>
+<category>중고커피머신 매입</category>
+<category>지역별 전문 상담</category>
+
+<description>카페폐업과 중고커피머신, 제빙기, 그라인더, 냉장쇼케이스 및 베이커리 장비의 매입 상담과 지역별 전문 서비스 안내.</description>
+
+<content:encoded><![CDATA[
+
+<h1>통합커피장비센터 전문 서비스 안내</h1>
+
+<h2>카페폐업 및 중고커피장비 매입</h2>
+
+<p>개인 카페와 프랜차이즈 커피숍, 디저트 카페, 베이커리 카페 및 브런치 카페에서 사용하셨던 중고커피장비의 매입과 일괄정리 상담을 안내합니다.</p>
+
+<h2>업소용 중고커피머신 매입</h2>
+
+<p>커피머신의 제조사와 모델명, 그룹 수, 제조연도, 추출 상태 및 관리 이력을 확인하여 매입 가능 여부를 상담합니다.</p>
+
+<h2>카페 주변기기 매입</h2>
+
+<p>원두그라인더, 업소용 제빙기, 블렌더, 핫워터디스펜서, 냉장쇼케이스 및 커피 제조에 필요한 주변기기를 상담합니다.</p>
+
+<h2>베이커리 장비 매입</h2>
+
+<p>데크오븐, 컨벡션오븐, 반죽기, 도우컨디셔너 및 제과 제빵설비의 제품 상태와 설치 환경을 확인합니다.</p>
+
+<h2>카페장비 매입 진행절차</h2>
+
+<ol>
+<li>매장 위치와 상담 목적 확인</li>
+<li>장비 전체 사진과 제품 정보 확인</li>
+<li>중고장비 매입 가능 여부 상담</li>
+<li>무료 사진견적 안내</li>
+<li>방문 및 장비 반출 일정 협의</li>
+<li>협의된 조건에 따른 장비 반출 및 정산</li>
+</ol>
+
+<h2>지역별 카페폐업 전문 홈페이지</h2>
+
+<ul>
+
+<li><a href="https://tonghapcoffeecenter-hub.github.io/tonghap-coffee-center.github.io/daegu1.html">대구카페폐업 중고커피머신 매입</a></li>
+
+<li><a href="https://tonghapcoffeecenter-hub.github.io/tonghap-coffee-center.github.io/gyeongsan1.html">경산카페폐업 카페장비 매입</a></li>
+
+<li><a href="https://tonghapcoffeecenter-hub.github.io/tonghap-coffee-center.github.io/hyeonpung1.html">현풍카페폐업 커피장비 정리</a></li>
+
+<li><a href="https://tonghapcoffeecenter-hub.github.io/tonghap-coffee-center.github.io/gumi1.html">구미카페폐업 중고커피장비 매입</a></li>
+
+<li><a href="https://tonghapcoffeecenter-hub.github.io/tonghap-coffee-center.github.io/gimcheon1.html">김천카페폐업 카페장비 매입</a></li>
+
+<li><a href="https://tonghapcoffeecenter-hub.github.io/tonghap-coffee-center.github.io/andong1.html">안동카페폐업 커피머신 매입</a></li>
+
+<li><a href="https://tonghapcoffeecenter-hub.github.io/tonghap-coffee-center.github.io/pohang1.html">포항카페폐업 카페장비 일괄정리</a></li>
+
+<li><a href="https://tonghapcoffeecenter-hub.github.io/tonghap-coffee-center.github.io/gyeongju1.html">경주카페폐업 베이커리 장비 매입</a></li>
+
+<li><a href="https://tonghapcoffeecenter-hub.github.io/tonghap-coffee-center.github.io/busan1.html">부산카페폐업 중고커피장비 매입</a></li>
+
+<li><a href="https://tonghapcoffeecenter-hub.github.io/tonghap-coffee-center.github.io/ulsan1.html">울산카페폐업 카페장비 일괄정리</a></li>
+
+<li><a href="https://tonghapcoffeecenter-hub.github.io/tonghap-coffee-center.github.io/changwon1.html">창원카페폐업 커피장비 매입</a></li>
+
+<li><a href="https://tonghapcoffeecenter-hub.github.io/tonghap-coffee-center.github.io/gimhae1.html">김해카페폐업 중고커피머신 매입</a></li>
+
+<li><a href="https://tonghapcoffeecenter-hub.github.io/tonghap-coffee-center.github.io/yangsan1.html">양산카페폐업 카페장비 매입</a></li>
+
+<li><a href="https://tonghapcoffeecenter-hub.github.io/tonghap-coffee-center.github.io/jinju1.html">진주카페폐업 베이커리 장비 매입</a></li>
+
+<li><a href="https://tonghapcoffeecenter-hub.github.io/tonghap-coffee-center.github.io/sacheon1.html">사천카페폐업 카페장비 정리</a></li>
+
+<li><a href="https://tonghapcoffeecenter-hub.github.io/tonghap-coffee-center.github.io/geoje1.html">거제카페폐업 중고커피장비 매입</a></li>
+
+<li><a href="https://tonghapcoffeecenter-hub.github.io/tonghap-coffee-center.github.io/tongyeong1.html">통영카페폐업 커피머신 매입</a></li>
+
+<li><a href="https://tonghapcoffeecenter-hub.github.io/tonghap-coffee-center.github.io/daejeon1.html">대전카페폐업 중고커피장비 매입</a></li>
+
+</ul>
+
+<h2>무료견적 및 고객상담</h2>
+
+<p>제품의 제조연도와 모델명, 작동 상태, 관리 이력 및 현장 반출 조건에 따라 매입 가능 여부와 견적이 달라질 수 있습니다.</p>
+
+<p><a href="https://tonghap-used-center.github.io/tonghap-center/">무료견적 보기</a></p>
+
+<p>대표전화 : 010-8877-5951</p>
+<p>카카오톡 ID : pg3040</p>
+<p>이메일 : kimsuyoung0118@naver.com</p>
+
+<p><a href="https://tonghapcoffeecenter-hub.github.io/tonghap-coffee-center.github.io/">통합커피장비센터 전문 서비스 홈페이지</a></p>
+
+<p><a href="https://tonghapcoffeecenter-hub.github.io/">통합커피장비센터 공식 홈페이지</a></p>
+
+<p>통합커피장비센터 EVER KOREA</p>
+
+]]></content:encoded>
+
+</item>
+
+</channel>
+
 </rss>
